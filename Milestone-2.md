@@ -18,4 +18,7 @@ Dilraj:
 
 
 Jordan:
+1. Pull requests when wanting to create my own branch. The page wasn't loaded with the changes, so I had to clean and re-build the project.
+2. Learning more about Github features like Wiki, projects, commit message etiquette, e.t.c.
+3. The instructions in the PDF. They were unclear, and difficult to understand.
 
