@@ -8,6 +8,7 @@ Questions about the Assignment:
 3. What will you change for the next section?
 
 Answers from Group Members:
+
 Aaron:
 1. Coordinating the pull requests and merging branches
 2. Learning other features of github like permalinks, tags, projects, e.t.c.
