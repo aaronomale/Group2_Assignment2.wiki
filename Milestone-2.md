@@ -15,7 +15,9 @@ Aaron:
 3. The instructions in the PDF are unclear. So better instructions.
 
 Dilraj:
-
+1. A challenging part for me was using GitHub and Eclipse as there were issues with projects running on older code even though the code was updated from GitHub. I figured out the issue was that I had to clean the project on my PC and rebuild it. 
+2. A valuable part of this assignment was learning to use git flow in a group setting and experiencing how valuable it is when working with multiple collaborators.
+3. Next time I would try to communicate better with my team as there was some miscommunication at times. Luckily the the misunderstanding was cleared up very quickly in our meeting.
 
 
 Jordan:
